@@ -1,14 +1,14 @@
-<p align="center" href="https://esponjosin.com">
-    <img align="center" class="image" src="https://esponjosin.com/assets/img/avatar.gif" style="border-radius:60px;" width="120" height="120">
+<p align="center" href="https://z3mog.com">
+    <img align="center" class="image" src="https://z3mog.com/assets/img/avatar.gif" style="border-radius:60px;" width="120" height="120">
 </p>
 
 <p align="center" style="margin: 20px;">
-    <a href="https://github.com/Esponjosin" alt="GitHub"><img style="width:20px;" src="https://cdn-icons-png.flaticon.com/512/25/25231.png"></a>
+    <a href="https://github.com/z3mog" alt="GitHub"><img style="width:20px;" src="https://cdn-icons-png.flaticon.com/512/25/25231.png"></a>
 </p>
 
 <details align="center">
     <p align="center">
-    <img align="center" src="https://github-readme-stats.vercel.app/api?username=esponjosin&show_icons=true&theme=tokyonight" />
+    <img align="center" src="https://github-readme-stats.vercel.app/api?username=z3mog&show_icons=true&theme=tokyonight" />
     </p>
 </details>
 
@@ -17,12 +17,12 @@
 ```ts
 import * as fs from 'fs';
 
-import { Voice, Person, StyleCode, Postures, Posture } from './structures/Esponjosin';
+import { Voice, Person, StyleCode, Postures, Posture } from './structures/z3mog';
 
 import { FastFood } from './24Hours';
 import { Food } from './supermarket';
 
-export default class Esponjosin extends Person {
+export default class z3mog extends Person {
 
     private realname: string
     private internetname: string
@@ -114,7 +114,7 @@ export default class Esponjosin extends Person {
     }
 
     public async die(atAge: number): void {
-        console.log(`Esponjosin has died at ${atAge} years old`)
+        console.log(`z3mog has died at ${atAge} years old`)
         return process.exit(0)
     }
 
@@ -122,4 +122,4 @@ export default class Esponjosin extends Person {
 
 ```
 
-<p align ="center" style="margin: 20px;"><img src="https://komarev.com/ghpvc/?username=esponjosin&style=flat-square&label=Hyper+super+duper+ultra+deluxe+mega+tera+giga+penta+hexa+zetta+yotta+counter"></p>
+<p align ="center" style="margin: 20px;"><img src="https://komarev.com/ghpvc/?username=z3mog&style=flat-square&label=Hyper+super+duper+ultra+deluxe+mega+tera+giga+penta+hexa+zetta+yotta+counter"></p>

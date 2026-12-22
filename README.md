@@ -2,7 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:160d29,50:4c1d95,100:7c3aed&height=140&section=header&text=ZEMOG&fontSize=56&fontColor=f5f3ff&fontAlignY=38&desc=Desarrollador%20full-stack%20%C2%B7%20C%C3%B3rdoba%2C%20Argentina%20(UTC-3)&descAlignY=62&descSize=16" width="100%" alt="Banner Zemog" />
 
-`handle en GitHub: z3mog (Zemog no estaba disponible)`
 
 [![GitHub](https://img.shields.io/badge/GitHub-z3mog-120c1f?style=for-the-badge&logo=github&logoColor=c4b5fd&labelColor=090510)](https://github.com/z3mog)
 [![Estado](https://img.shields.io/badge/Estado-Disponible-5b21b6?style=for-the-badge&labelColor=090510)](#sobre-mí)

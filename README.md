@@ -1,125 +1,61 @@
-<p align="center" href="https://esponjosin.com">
-    <img align="center" class="image" src="https://esponjosin.com/assets/img/avatar.gif" style="border-radius:60px;" width="120" height="120">
-</p>
+<div align="center">
 
-<p align="center" style="margin: 20px;">
-    <a href="https://github.com/z3mog" alt="GitHub"><img style="width:20px;" src="https://cdn-icons-png.flaticon.com/512/25/25231.png"></a>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:160d29,50:4c1d95,100:7c3aed&height=140&section=header&text=ZEMOG&fontSize=56&fontColor=f5f3ff&fontAlignY=38&desc=Desarrollador%20full-stack%20%C2%B7%20C%C3%B3rdoba%2C%20Argentina%20(UTC-3)&descAlignY=62&descSize=16" width="100%" alt="Banner Zemog" />
 
-<details align="center">
-    <p align="center">
-    <img align="center" src="https://github-readme-stats.vercel.app/api?username=z3mog&show_icons=true&theme=tokyonight" />
-    </p>
+`handle en GitHub: z3mog (Zemog no estaba disponible)`
+
+[![GitHub](https://img.shields.io/badge/GitHub-z3mog-120c1f?style=for-the-badge&logo=github&logoColor=c4b5fd&labelColor=090510)](https://github.com/z3mog)
+[![Estado](https://img.shields.io/badge/Estado-Disponible-5b21b6?style=for-the-badge&labelColor=090510)](#sobre-mí)
+[![Views](https://komarev.com/ghpvc/?username=z3mog&style=for-the-badge&label=VISITAS&color=7c3aed)](https://github.com/z3mog)
+
+</div>
+
+---
+
+### Sobre mí
+
+Soy **Ulises Gómez** — visualmente **Zemog**, en GitHub **`z3mog`**. Diseño y construyo productos web de punta a punta con interfaces rápidas, APIs confiables y código que un equipo pueda mantener.
+
+- **Stack:** React · Astro · Node.js · TypeScript · Rust · Tauri
+- **Enfoque:** Rendimiento, arquitectura limpia, herramientas CLI/desktop y trabajo remoto
+- **Lema:** *Gómez al revés, código al derecho*
+
+---
+
+### Estadísticas y actividad
+
+<details open>
+<summary><b>Métricas generales, lenguajes y racha</b></summary>
+<br>
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=z3mog&show_icons=true&theme=tokyonight&hide_border=true&bg_color=090510&title_color=a78bfa&icon_color=c4b5fd&ring_color=7c3aed" height="165" alt="Stats de z3mog" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=z3mog&layout=compact&theme=tokyonight&hide_border=true&bg_color=090510&title_color=a78bfa" height="165" alt="Top lenguajes de z3mog" />
+
+<br>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=z3mog&theme=tokyonight&hide_border=true&background=090510&ring=7c3aed&fire=a78bfa&currStreakLabel=e9d5ff" alt="Racha de commits de z3mog" />
+
+<br>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=z3mog&bg_color=090510&color=c4b5fd&line=7c3aed&point=e9d5ff&area_color=4c1d95&hide_border=true" width="100%" alt="Gráfico de actividad de z3mog" />
+
+</div>
 </details>
 
-<p align="center" style="margin: 20px;">My Code:</p>
+---
+
+### `zemog.ts`
 
 ```ts
-import * as fs from 'fs';
+export class Zemog {
+  readonly displayName = "Zemog";
+  readonly githubHandle = "z3mog";
+  readonly location = "Córdoba, Argentina" as const;
+  readonly stack = ["React", "Astro", "Node.js", "TypeScript", "Rust"] as const;
+  readonly motto = "Gómez al revés, código al derecho";
 
-import { Voice, Person, StyleCode, Postures, Posture } from './structures/Zemog';
-
-import { FastFood } from './24Hours';
-import { Food } from './supermarket';
-
-export default class Zemog extends Person {
-
-    private realname: string
-    private internetname: string
-    private age: number
-    private sleeping: boolean
-
-    constructor(realname: string, internetname: string, age: number) {
-        
-        this._realname = realname;
-        this._internetname = internetname;
-        this._age = age;
-        this._sleeping = false;
-
-    }
-
-    public async Speak(text: string): Voice {
-        return new Voice(text);
-    }
-
-    public async sleep(atHour: number): void {
-
-        const isWeekend: boolean = ([0,6].indexOf(new Date().getDay()) != -1);
-
-        if(this.isTimeToSleep(atHour, !isWeekend) && !this.sleeping) {
-
-            this.sleeping = true;
-
-            setTimeout(function () {
-                this.sleepig = false;
-                this.Speak('Good Morning!');
-            }, 7200000)
-
-        }
-
-    }
-
-    public async normalEat(food: Food): Voice {
-        
-        var belly: Food[] = [];
-        
-        belly.push(food);
-        
-        return this.Speak('Tabemono o arigatō');
-
-    }
-
-    public async fastEat(food: FastFood): Voice {
-        
-        var belly: FastFood[] = [];
-        
-        belly.push(food);
-        
-        return this.Speak('It was delicious!');
-
-    }
-
-    public async party(): boolean {
-
-        if(this.sleeping) return false;
-
-        const isWeekend: boolean = ([0,6].indexOf(new Date().getDay()) != -1);
-
-        if(isWeekend && this.friendsNear.length > 5 && this.location == 'disco') {
-            return this.startDance(Postures.random());
-        }
-
-    }
-
-    private isTimeToSleep(atHour: number, atMorning: boolean): boolean {
-
-        let argTime: string = new Date().toLocaleString("en-US", { timeZone: 'America/Argentina/Cordoba' });
-
-        let hour: string = argTime.split(' ')[1].split(':')[0];
-
-        let isMorning: boolean = argTime.includes('AM');
-
-        return atMorning ? isMorning ? hour == atHour : false : !atMorning && !isMorning && hour == atHour;
-
-    }
-
-    private async code(inFile: string): string {
-        
-        let code = new StyleCode();
-
-        fs.writeFileSync(inFile, code);
-        
-        return code;
-
-    }
-
-    public async die(atAge: number): void {
-        console.log(`Zemog has died at ${atAge} years old`)
-        return process.exit(0)
-    }
-
+  build(target: string) {
+    return { owner: this.displayName, handle: this.githubHandle, target, resilient: true };
+  }
 }
-
-```
-
-<p align ="center" style="margin: 20px;"><img src="https://komarev.com/ghpvc/?username=z3mog&style=flat-square&label=Hyper+super+duper+ultra+deluxe+mega+tera+giga+penta+hexa+zetta+yotta+counter"></p>

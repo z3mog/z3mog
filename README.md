@@ -1,5 +1,5 @@
-<p align="center" href="https://z3mog.com">
-    <img align="center" class="image" src="https://z3mog.com/assets/img/avatar.gif" style="border-radius:60px;" width="120" height="120">
+<p align="center" href="https://esponjosin.com">
+    <img align="center" class="image" src="https://esponjosin.com/assets/img/avatar.gif" style="border-radius:60px;" width="120" height="120">
 </p>
 
 <p align="center" style="margin: 20px;">
@@ -17,12 +17,12 @@
 ```ts
 import * as fs from 'fs';
 
-import { Voice, Person, StyleCode, Postures, Posture } from './structures/z3mog';
+import { Voice, Person, StyleCode, Postures, Posture } from './structures/Zemog';
 
 import { FastFood } from './24Hours';
 import { Food } from './supermarket';
 
-export default class z3mog extends Person {
+export default class Zemog extends Person {
 
     private realname: string
     private internetname: string
@@ -114,7 +114,7 @@ export default class z3mog extends Person {
     }
 
     public async die(atAge: number): void {
-        console.log(`z3mog has died at ${atAge} years old`)
+        console.log(`Zemog has died at ${atAge} years old`)
         return process.exit(0)
     }
 

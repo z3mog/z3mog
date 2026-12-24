@@ -51,7 +51,6 @@ export class Zemog {
   readonly githubHandle = "z3mog";
   readonly location = "Córdoba, Argentina" as const;
   readonly stack = ["React", "Astro", "Node.js", "TypeScript", "Rust"] as const;
-  readonly motto = "Gómez al revés, código al derecho";
 
   build(target: string) {
     return { owner: this.displayName, handle: this.githubHandle, target, resilient: true };

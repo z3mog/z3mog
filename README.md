@@ -16,8 +16,7 @@
 Soy **Ulises Gómez** visualmente **Zemog**, en GitHub **`z3mog`**. Diseño y construyo productos web de punta a punta con interfaces rápidas, APIs confiables y código que un equipo pueda mantener.
 
 - **Stack:** React · Astro · Node.js · TypeScript · Rust · Tauri
-- **Enfoque:** Rendimiento, arquitectura limpia, herramientas CLI/desktop y trabajo remoto
-- **Lema:** *Gómez al revés, código al derecho*
+- **Enfoque:** Rendimiento, arquitectura limpia, herramientas CLI/desktop y trabajo remotO
 
 ---
 
